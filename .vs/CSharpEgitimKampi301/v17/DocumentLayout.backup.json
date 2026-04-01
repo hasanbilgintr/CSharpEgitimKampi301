@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|c:\\users\\hasan\\projects\\visualstudioprojets\\muratyucedagegitim\\csharpegitimkampi301\\csharpegitimkampi301.entityframeworkprojesi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|solutionrelative:csharpegitimkampi301.entityframeworkprojesi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\csharpegitimkampi301.entityframeworkprojesi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|solutionrelative:csharpegitimkampi301.entityframeworkprojesi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|c:\\users\\hasan\\projects\\visualstudioprojets\\muratyucedagegitim\\csharpegitimkampi301\\csharpegitimkampi301.entityframeworkprojesi\\frmstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|solutionrelative:csharpegitimkampi301.entityframeworkprojesi\\frmstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\csharpegitimkampi301.entityframeworkprojesi\\frmstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|solutionrelative:csharpegitimkampi301.entityframeworkprojesi\\frmstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\csharpegitimkampi301.entityframeworkprojesi\\frmlocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1815F7C1-2FDD-45EE-A9CB-98B693F09DBC}|CSharpEgitimKampi301.EntityFrameworkProjesi\\CSharpEgitimKampi301.EntityFrameworkProjesi.csproj|solutionrelative:csharpegitimkampi301.entityframeworkprojesi\\frmlocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DA0059B-6E9C-450A-98C7-90EC0B3CA0E5}|CSharpEgitimKampi301.PresentationLaye\\CSharpEgitimKampi301.PresentationLaye.csproj|C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\csharpegitimkampi301.presentationlaye\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DA0059B-6E9C-450A-98C7-90EC0B3CA0E5}|CSharpEgitimKampi301.PresentationLaye\\CSharpEgitimKampi301.PresentationLaye.csproj|solutionrelative:csharpegitimkampi301.presentationlaye\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799847A9-3334-41A3-9F36-16146B772AC5}|CSharpEgitimKampi301.BusinessLayer\\CSharpEgitimKampi301.BusinessLayer.csproj|C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\csharpegitimkampi301.businesslayer\\concreate\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799847A9-3334-41A3-9F36-16146B772AC5}|CSharpEgitimKampi301.BusinessLayer\\CSharpEgitimKampi301.BusinessLayer.csproj|solutionrelative:csharpegitimkampi301.businesslayer\\concreate\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DA0059B-6E9C-450A-98C7-90EC0B3CA0E5}|CSharpEgitimKampi301.PresentationLaye\\CSharpEgitimKampi301.PresentationLaye.csproj|C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\csharpegitimkampi301.presentationlaye\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0DA0059B-6E9C-450A-98C7-90EC0B3CA0E5}|CSharpEgitimKampi301.PresentationLaye\\CSharpEgitimKampi301.PresentationLaye.csproj|solutionrelative:csharpegitimkampi301.presentationlaye\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\Form1.cs",
+              "RelativeDocumentMoniker": "CSharpEgitimKampi301.EntityFrameworkProjesi\\Form1.cs",
+              "ToolTip": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\Form1.cs",
+              "RelativeToolTip": "CSharpEgitimKampi301.EntityFrameworkProjesi\\Form1.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAiwFMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:16:01.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmStatistics.cs",
+              "RelativeDocumentMoniker": "CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmStatistics.cs",
+              "ToolTip": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmStatistics.cs",
+              "RelativeToolTip": "CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmStatistics.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T12:28:29.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmStatistics.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmStatistics.cs",
+              "RelativeDocumentMoniker": "CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmStatistics.cs",
+              "ToolTip": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmStatistics.cs [Design]",
+              "RelativeToolTip": "CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmStatistics.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T12:28:27.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmLocation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmLocation.cs",
+              "RelativeDocumentMoniker": "CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmLocation.cs",
+              "ToolTip": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmLocation.cs [Design]",
+              "RelativeToolTip": "CSharpEgitimKampi301.EntityFrameworkProjesi\\FrmLocation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T12:28:26.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\Form1.cs",
+              "RelativeDocumentMoniker": "CSharpEgitimKampi301.EntityFrameworkProjesi\\Form1.cs",
+              "ToolTip": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.EntityFrameworkProjesi\\Form1.cs [Design]",
+              "RelativeToolTip": "CSharpEgitimKampi301.EntityFrameworkProjesi\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T12:28:24.092Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductManager.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.BusinessLayer\\Concreate\\ProductManager.cs",
+              "RelativeDocumentMoniker": "CSharpEgitimKampi301.BusinessLayer\\Concreate\\ProductManager.cs",
+              "ToolTip": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.BusinessLayer\\Concreate\\ProductManager.cs",
+              "RelativeToolTip": "CSharpEgitimKampi301.BusinessLayer\\Concreate\\ProductManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:02:45.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmProduct.cs",
+              "DocumentMoniker": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.PresentationLaye\\FrmProduct.cs",
+              "RelativeDocumentMoniker": "CSharpEgitimKampi301.PresentationLaye\\FrmProduct.cs",
+              "ToolTip": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.PresentationLaye\\FrmProduct.cs",
+              "RelativeToolTip": "CSharpEgitimKampi301.PresentationLaye\\FrmProduct.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAtwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:00:22.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmProduct.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.PresentationLaye\\FrmProduct.cs",
+              "RelativeDocumentMoniker": "CSharpEgitimKampi301.PresentationLaye\\FrmProduct.cs",
+              "ToolTip": "C:\\Users\\hasan\\Projects\\VisualStudioProjets\\MuratYucedagEgitim\\CSharpEgitimKampi301\\CSharpEgitimKampi301.PresentationLaye\\FrmProduct.cs [Design]",
+              "RelativeToolTip": "CSharpEgitimKampi301.PresentationLaye\\FrmProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:00:21.067Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
